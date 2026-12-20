@@ -66,3 +66,12 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# Output from aicam-detect.py --save and local backups
+*.jpg
+*.h264
+config.txt.aicam-*
